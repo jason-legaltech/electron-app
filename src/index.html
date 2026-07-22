@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'" />
+    <title>Electron App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero" aria-labelledby="page-title">
+        <p class="eyebrow">Electron starter</p>
+        <h1 id="page-title">Build something worth opening.</h1>
+        <p class="intro">
+          A small, secure desktop foundation with a main process, isolated
+          preload bridge, and a polished renderer.
+        </p>
+        <div class="actions">
+          <button id="counter" type="button">Clicks: 0</button>
+          <span id="status" role="status">Ready for your idea</span>
+        </div>
+      </section>
+
+      <aside class="details" aria-label="Runtime information">
+        <div class="signal" aria-hidden="true"></div>
+        <p class="details-label">Runtime</p>
+        <dl>
+          <div><dt>Electron</dt><dd id="electron-version">—</dd></div>
+          <div><dt>Chromium</dt><dd id="chrome-version">—</dd></div>
+          <div><dt>Node.js</dt><dd id="node-version">—</dd></div>
+        </dl>
+      </aside>
+    </main>
+    <script src="renderer.js"></script>
+  </body>
+</html>

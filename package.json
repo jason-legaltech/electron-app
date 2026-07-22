@@ -1,0 +1,24 @@
+{
+  "name": "electron-app",
+  "version": "1.0.0",
+  "packageManager": "pnpm@11.9.0",
+  "description": "A secure Electron desktop app starter",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron ."
+  },
+  "keywords": [
+    "electron",
+    "desktop"
+  ],
+  "author": "jason-legaltech",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jason-legaltech/electron-app.git"
+  },
+  "devDependencies": {
+    "electron": "^43.2.0"
+  }
+}
